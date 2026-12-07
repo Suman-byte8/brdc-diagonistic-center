@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, EffectFade } from 'swiper/modules';
-import { heroBanners } from '@/app/data/homeData';
+import { activeHeroBanners } from '@/app/data/homeData';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 
 // Import Swiper styles
@@ -15,7 +15,7 @@ import 'swiper/css/effect-fade';
 export default function Hero() {
   const [activeIdx, setActiveIdx] = useState(0);
   const swiperRef               = useRef(null);
-  const displayedBanners        = heroBanners.filter((b) => b.display);
+  const displayedBanners        = activeHeroBanners;
 
   if (displayedBanners.length === 0) return null;
 

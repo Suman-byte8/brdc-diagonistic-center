@@ -10,6 +10,7 @@ import drMahendram from "@/app/assets/doctorHeroBanner/Dr_Mahendra_M_Website_cov
 import drKunalHaldar from "@/app/assets/doctorHeroBanner/Dr_Kunal_Haldar_Website_cover.jpg";
 import drMrinalMandal from "@/app/assets/doctorHeroBanner/Dr_Mrinal_Mandal_Website_cover.jpg";
 import drMohitNahata from "@/app/assets/doctorHeroBanner/Dr_Mohit_Nahata_Website_cover.jpg";
+import { detailedDoctors, isDoctorLive } from "@/app/data/doctorsData";
 
 // Feature Images
 import healthCheck from "@/app/assets/homeFeature/healthCheck.png";
@@ -63,7 +64,7 @@ export const heroBanners = [
   },
   {
     id: 7,
-    display: true,
+    display: false,
     imageSrc: drSarwarHossain,
     link: "/our-doctors/dr-sarwar-hossain",
     altText: "Dr. Sarwar Hossain Banner",
@@ -104,6 +105,15 @@ export const heroBanners = [
     altText: "Dr. Mohit Nahata Banner",
   },
 ];
+
+export const activeHeroBanners = heroBanners.filter((banner) => {
+  if (!banner.display) return false;
+
+  const slug = banner.link.split("/").pop();
+  const doctor = detailedDoctors.find((profile) => profile.slug === slug);
+
+  return isDoctorLive(doctor);
+});
 
 export const featuresData = [
   {

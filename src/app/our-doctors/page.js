@@ -2,7 +2,7 @@ import CTABanner from "@/components/ui/CTABanner";
 import DoctorsHero from "@/components/our-doctors/DoctorsHero";
 import DoctorsDirectory from "@/components/our-doctors/DoctorsDirectory";
 import { detailedDoctors, doctorsData, isDoctorLive } from "@/app/data/doctorsData";
-import { heroBanners } from "@/app/data/homeData";
+import { activeHeroBanners } from "@/app/data/homeData";
 
 export const metadata = {
   title: "Our Specialized Doctors",
@@ -11,9 +11,7 @@ export const metadata = {
 };
 
 const activeBannerBySlug = new Map(
-  heroBanners
-    .filter((banner) => banner.display)
-    .map((banner) => [banner.link.split("/").pop(), banner.link])
+  activeHeroBanners.map((banner) => [banner.link.split("/").pop(), banner.link])
 );
 
 function getDoctorProfile(doctorName) {

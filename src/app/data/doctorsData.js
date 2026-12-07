@@ -468,13 +468,13 @@ export const detailedDoctors = [
       city: "Malda, West Bengal",
     },
     appointment: {
-      date: "05/12/2026",
+      date: "09/01/2027",
       time: "08:30 AM to 10:30 AM",
-      displayDate: "05/12/2026 (Saturday)",
+      displayDate: "09/01/2027 (Saturday)",
     },
     notice: {
       title: "Special Consultation Camp at Malda",
-      text: "Dr. Kundan Kumar will be available for consultation at B.R Diagnostic Center, Malda on <strong>05/12/2026 (Saturday)</strong> from <strong>8:30 AM onwards</strong>. Book your slot now!",
+      text: "Dr. Kundan Kumar will be available for consultation at B.R Diagnostic Center, Malda on <strong>09/01/2027 (Saturday)</strong> from <strong>8:30 AM onwards</strong>. Book your slot now!",
     },
     appointmentTypes: [
       { value: "", label: "Select Type" },
@@ -543,13 +543,13 @@ export const detailedDoctors = [
       city: "Malda, West Bengal",
     },
     appointment: {
-      date: "05/12/2026",
-      time: "08:00 AM onwards",
-      displayDate: "05/12/2026 (Saturday)",
+      date: "16/01/2027",
+      time: "08:00 AM (Full Day)",
+      displayDate: "16/01/2027 (Saturday)",
     },
     notice: {
       title: "Special Consultation Camp at Malda",
-      text: "Dr. Y. Radhakrishna will be available for consultation at B.R Diagnostic Center, Malda on <strong>05/12/2026 (Saturday)</strong>. Book your slot now!",
+      text: "Dr. Y. Radhakrishna will be available for consultation at B.R Diagnostic Center, Malda on <strong>16/01/2027 (Saturday)</strong> from <strong>8:00 AM for the full day</strong>. Book your slot now!",
     },
     appointmentTypes: [
       { value: "", label: "Select Type" },
