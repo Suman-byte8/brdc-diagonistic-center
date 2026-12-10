@@ -602,7 +602,6 @@ export const detailedDoctors = [
 
   {
     slug: "dr-chayan-kumar-roy",
-    disabled: true,
     name: "Dr. Chayan Kumar Roy",
     displayName: "DR. CHAYAN KUMAR ROY",
     specialty: "GASTROENTEROLOGIST",
@@ -622,13 +621,13 @@ export const detailedDoctors = [
       city: "Malda, West Bengal",
     },
     appointment: {
-      date: "11/11/2026",
+      date: "24/12/2026",
       time: "09:00 AM onwards",
-      displayDate: "11/11/2026",
+      displayDate: "24/12/2026",
     },
     notice: {
       title: "Special Consultation Camp at Malda",
-      text: "Dr. Chayan Kumar Roy will be available for consultation at B.R Diagnostic Center, Malda on <strong>11/11/2026</strong>. Book your slot now!",
+      text: "Dr. Chayan Kumar Roy will be available for consultation at B.R Diagnostic Center, Malda on <strong>24/12/2026</strong>. Book your slot now!",
     },
     appointmentTypes: [
       { value: "", label: "Select Type" },
